@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Studio · AI 短剧</title>
+  <link rel="stylesheet" href="/ui/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="slate">
+      <span class="slate-mark">STUDIO</span>
+      <h1 id="project-title">—</h1>
+      <span id="project-format" class="meta"></span>
+    </div>
+    <div class="topbar-right">
+      <button id="refresh-pill" class="pill" hidden>有新内容 · 刷新</button>
+      <label class="project-picker">
+        <span class="sr-only">选择项目</span>
+        <select id="project-select" aria-label="选择项目"></select>
+      </label>
+    </div>
+  </header>
+
+  <nav class="tabs" aria-label="Studio 分区">
+    <button data-tab="overview" class="tab">总览</button>
+    <button data-tab="assets" class="tab">素材库</button>
+    <button data-tab="segments" class="tab">分段</button>
+    <button data-tab="cuts" class="tab">成片与意见</button>
+  </nav>
+
+  <main id="view" tabindex="-1"></main>
+
+  <div id="lightbox" class="lightbox" hidden>
+    <button class="lightbox-close" aria-label="关闭">×</button>
+    <img alt="">
+    <p class="lightbox-caption"></p>
+  </div>
+
+  <div id="viewer" class="viewer" hidden role="dialog" aria-modal="true" aria-label="放大看和聊天"></div>
+
+  <script src="/ui/dialogs.js"></script>
+  <script src="/ui/app.js"></script>
+  <script src="/ui/chat-choices.js"></script>
+  <script src="/ui/shots.js"></script>
+  <script src="/ui/shots-refs.js"></script>
+  <script src="/ui/episodes.js"></script>
+  <script src="/ui/editor.js"></script>
+  <script src="/ui/editor-tracks.js"></script>
+  <script src="/ui/editor-audio.js"></script>
+</body>
+</html>

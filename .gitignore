@@ -1,0 +1,20 @@
+# 密钥 / secrets
+.env
+.env.*
+!.env.example
+
+# 本机环境 / local environment
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+logs/
+Studio.app/
+
+# 项目素材和聊天记录：只上传示例项目 / only the example project is tracked
+projects/*
+!projects/example/
+projects/example/chats/
+projects/example/feedback.jsonl
+projects/example/edits/
+**/chats/

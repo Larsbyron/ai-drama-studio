@@ -1,0 +1,8 @@
+{
+  "title": "示例短剧",
+  "format": "竖屏 9:16 · 示例项目（占位素材）",
+  "segments": [
+    {"id": "S01", "episode": 1, "title": "街口等人", "status": "review", "note": "占位视频：纯色画面 + 正弦音"},
+    {"id": "S02", "episode": 1, "title": "雨中相遇", "status": "review", "note": "占位视频：纯色画面 + 正弦音"}
+  ]
+}
